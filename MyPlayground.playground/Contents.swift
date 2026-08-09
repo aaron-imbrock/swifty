@@ -53,42 +53,116 @@ import UIKit
 //let reversedPresidents = presidents.reversed()
 //print(reversedPresidents)
 
-let hasGraduated = [
-    "Eric": false,
-    "Maeve": true,
-    "Otis": false,
-]
+//let hasGraduated = [
+//    "Eric": false,
+//    "Maeve": true,
+//    "Otis": false,
+//]
+//
+//let olympics = [
+//    2012: "London",
+//    2016: "Rio de Janeiro",
+//    2021: "Tokyo"
+//]
+//
+//print(olympics[2012, default: "Unknown"])
+//
+//var heights = [String: Int]()
+//heights["Yao Ming"] = 229
+//heights["Shaquille O'Neal"] = 216
+//heights["LeBron James"] = 206
+//
+//var archEnemies = [String: String]()
+//archEnemies["Batman"] = "The Joker"
+//archEnemies["Superman"] = "Lex Luthor"
+//
+//let people = Set(["Denzel Washington", "Tom Cruise", "Nicolas Cage", "Samuel L. Jackson"])
+//print(people)
+//
+//var opeople = Set<String>()
+//opeople.insert("Denzel Washington")
+//opeople.insert("Tom Cruise")
+//opeople.insert("Nicolas Cage")
+//opeople.insert("Samuel L Jackson")
+//
+//enum Weekday {
+//    case monday
+//    case tuesday
+//    case wednesday
+//    case thursday
+//    case friday
+//}
 
-let olympics = [
-    2012: "London",
-    2016: "Rio de Janeiro",
-    2021: "Tokyo"
-]
+// Ordered data in arrays
 
-print(olympics[2012, default: "Unknown"])
+var beatles = ["John", "Paul", "George", "Ringo"]
+let numbers = [4, 8, 15, 16, 23, 42]
+var temperatures = [25.3, 28.2, 26.4]
 
-var heights = [String: Int]()
-heights["Yao Ming"] = 229
-heights["Shaquille O'Neal"] = 216
-heights["LeBron James"] = 206
+print(beatles[0])
+print(numbers[1])
+print(temperatures[2])
 
-var archEnemies = [String: String]()
-archEnemies["Batman"] = "The Joker"
-archEnemies["Superman"] = "Lex Luthor"
+beatles.append("Adrian")
+beatles.append("Allen")
+beatles.append("Adrian")
+beatles.append("Novall")
+beatles.append("Vivian")
 
-let people = Set(["Denzel Washington", "Tom Cruise", "Nicolas Cage", "Samuel L. Jackson"])
-print(people)
+//temperates.append("Chris")
 
-var opeople = Set<String>()
-opeople.insert("Denzel Washington")
-opeople.insert("Tom Cruise")
-opeople.insert("Nicolas Cage")
-opeople.insert("Samuel L Jackson")
+let firstBeatle = beatles[0]
+let firstNumber = numbers[0]
+//let notAllowed = firstBeatle + firstNumber
 
-enum Weekday {
-    case monday
-    case tuesday
-    case wednesday
-    case thursday
-    case friday
+// type annotations
+// Complex data types, part 2
+
+//let surname = "Lasso"
+//let score = 0
+
+let surname: String = "Lasso"
+//let score: Int = 0
+
+var score: Double = 0
+
+let playerName: String = "Roy"
+var luckNumber: Int = 13
+let pi: Double = 3.141
+var isAuthenticated: Bool = true
+var albums: [String] = ["Red", "Fearless"]
+
+var user: [String: String] = ["id": "@twostraws"]
+
+var books: Set<String> = Set(["The Bluest Eye", "Foundation", "Girl, Woman, Other"])
+
+var soda: [String] = ["Coke", "Pepsi", "Irn-Bru"]
+
+// An empty array of strings with type annotation
+var teams: [String] = [String]()
+var oteams: [String] = []
+
+var setTeams: Set<String> = []
+
+enum UIStyle {
+    case light, dark, system
 }
+
+var style = UIStyle.light
+
+// Create an empty const, then assign a value later
+
+let username: String
+username = "@twostraws"
+print(username)
+
+// This is possible, sometimes
+//let score: Int = "Zero"
+
+// Checkpoint 2
+
+let oalbums: [String] = ["Red", "Fearless", "Red"]
+print(oalbums.count)
+let setalbums: Set<String> = Set(oalbums)
+print(setalbums.count)
+
