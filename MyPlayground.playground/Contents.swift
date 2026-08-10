@@ -95,74 +95,183 @@ import UIKit
 
 // Ordered data in arrays
 
-var beatles = ["John", "Paul", "George", "Ringo"]
-let numbers = [4, 8, 15, 16, 23, 42]
-var temperatures = [25.3, 28.2, 26.4]
+//var beatles = ["John", "Paul", "George", "Ringo"]
+//let numbers = [4, 8, 15, 16, 23, 42]
+//var temperatures = [25.3, 28.2, 26.4]
+//
+//print(beatles[0])
+//print(numbers[1])
+//print(temperatures[2])
+//
+//beatles.append("Adrian")
+//beatles.append("Allen")
+//beatles.append("Adrian")
+//beatles.append("Novall")
+//beatles.append("Vivian")
+//
+////temperates.append("Chris")
+//
+//let firstBeatle = beatles[0]
+//let firstNumber = numbers[0]
+////let notAllowed = firstBeatle + firstNumber
+//
+//// type annotations
+//// Complex data types, part 2
+//
+////let surname = "Lasso"
+////let score = 0
+//
+//let surname: String = "Lasso"
+////let score: Int = 0
+//
+//var score: Double = 0
+//
+//let playerName: String = "Roy"
+//var luckNumber: Int = 13
+//let pi: Double = 3.141
+//var isAuthenticated: Bool = true
+//var albums: [String] = ["Red", "Fearless"]
+//
+//var user: [String: String] = ["id": "@twostraws"]
+//
+//var books: Set<String> = Set(["The Bluest Eye", "Foundation", "Girl, Woman, Other"])
+//
+//var soda: [String] = ["Coke", "Pepsi", "Irn-Bru"]
+//
+//// An empty array of strings with type annotation
+//var teams: [String] = [String]()
+//var oteams: [String] = []
+//
+//var setTeams: Set<String> = []
+//
+//enum UIStyle {
+//    case light, dark, system
+//}
+//
+//var style = UIStyle.light
+//
+//// Create an empty const, then assign a value later
+//
+//let username: String
+//username = "@twostraws"
+//print(username)
+//
+//// This is possible, sometimes
+////let score: Int = "Zero"
+//
+//// Checkpoint 2
+//
+//let oalbums: [String] = ["Red", "Fearless", "Red"]
+//print(oalbums.count)
+//let setalbums: Set<String> = Set(oalbums)
+//print(setalbums.count)
 
-print(beatles[0])
-print(numbers[1])
-print(temperatures[2])
+// Conditions
 
-beatles.append("Adrian")
-beatles.append("Allen")
-beatles.append("Adrian")
-beatles.append("Novall")
-beatles.append("Vivian")
+let newscore = 85
 
-//temperates.append("Chris")
-
-let firstBeatle = beatles[0]
-let firstNumber = numbers[0]
-//let notAllowed = firstBeatle + firstNumber
-
-// type annotations
-// Complex data types, part 2
-
-//let surname = "Lasso"
-//let score = 0
-
-let surname: String = "Lasso"
-//let score: Int = 0
-
-var score: Double = 0
-
-let playerName: String = "Roy"
-var luckNumber: Int = 13
-let pi: Double = 3.141
-var isAuthenticated: Bool = true
-var albums: [String] = ["Red", "Fearless"]
-
-var user: [String: String] = ["id": "@twostraws"]
-
-var books: Set<String> = Set(["The Bluest Eye", "Foundation", "Girl, Woman, Other"])
-
-var soda: [String] = ["Coke", "Pepsi", "Irn-Bru"]
-
-// An empty array of strings with type annotation
-var teams: [String] = [String]()
-var oteams: [String] = []
-
-var setTeams: Set<String> = []
-
-enum UIStyle {
-    case light, dark, system
+if newscore > 80 {
+    print("Great job!")
 }
 
-var style = UIStyle.light
+let speed = 88
+let percentage = 85
+let age = 18
 
-// Create an empty const, then assign a value later
+if speed >= 88 {
+    print("Where we're going we don't need roads")
+}
 
-let username: String
-username = "@twostraws"
-print(username)
+if percentage < 85 {
+    print("Sorry, you failed the test.")
+}
 
-// This is possible, sometimes
-//let score: Int = "Zero"
+if age >= 18 {
+    print("You're eligible to vote.")
+}
 
-// Checkpoint 2
+let ourName = "Dave Lister"
+let friendName = "Arnold Rimmer"
 
-let oalbums: [String] = ["Red", "Fearless", "Red"]
-print(oalbums.count)
-let setalbums: Set<String> = Set(oalbums)
-print(setalbums.count)
+if ourName < friendName {
+    print("It's \(ourName) vs \(friendName)")
+}
+if ourName > friendName {
+    print("It's \(friendName) vs \(ourName)")
+}
+
+var nnumbers = [1, 2, 3]
+
+nnumbers.append(4)
+if nnumbers.count > 3 {
+    nnumbers.remove(at: 0)
+}
+print(nnumbers)
+
+let country = "Canada"
+
+if (country == "Australia") {
+    print("G'day!")
+}
+
+let name = "Taylor Swift"
+if (name != "Anonymous") {
+    print("Welcome, \(name)")
+}
+
+var username = "taylorswift13"
+if (username == "") {
+    username = "Anonymous"
+}
+print("Welcome, \(username)")
+
+if username.count == 0 {
+    username = "Anonymous"
+}
+
+// username.isEmpty == true
+if username.isEmpty {
+    username = "Anonymous"
+}
+
+let firstName = "Paul"
+let secondName = "Sophie"
+
+let firstAge = 40
+let secondAge = 10
+
+print(firstName == secondName)
+print(firstName != secondName)
+print(firstName < secondName)
+print(firstName >= secondName)
+
+print(firstAge == secondAge)
+print(firstAge != secondAge)
+print(firstAge < secondAge)
+print(firstAge >= secondAge)
+
+enum Sizes: Comparable {
+    case small
+    case medium
+    case large
+}
+
+let first = Sizes.small
+let second = Sizes.large
+print(first < second)
+
+let nage = 16
+//if nage >= 18 {
+//    print("You can vote in the next election.")
+//}
+//
+//if nage < 18 {
+//    print("Sorry, you're too young to vote.")
+//}
+
+if nage >= 18 {
+    print("You can vote in the next election.")
+} else {
+    print("Sorry, you're too young to vote.")
+}
 
